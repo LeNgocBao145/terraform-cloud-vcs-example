@@ -10,11 +10,11 @@ data "aws_ami" "ami" {
   most_recent = true
 #  owners      = ["099720109477"] # Canonical
 
-  owners      = ["amazon"]
+  owners      = ["099720109477"]
 
   filter {
     name   = "name"
-    values = ["amzn2-ami-hvm-*"]
+    values = ["ubuntu/images/hvm-ssd/ubuntu-xenial-16.04-amd64-server-20170721"]
   }
 
   filter {
