@@ -8,11 +8,13 @@ provider "aws" {
 
 data "aws_ami" "ami" {
   most_recent = true
-  owners      = ["099720109477"] # Canonical
+#  owners      = ["099720109477"] # Canonical
+
+  owners      = ["amazon"]
 
   filter {
     name   = "name"
-    values = ["ubuntu/images/hvm-ssd-gp3/ubuntu-noble-24.04-amd64-server-*"]
+    values = ["amzn2-ami-hvm-*"]
   }
 
   filter {
